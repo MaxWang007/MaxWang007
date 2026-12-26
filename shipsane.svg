@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40" viewBox="0 0 200 40" role="img">
+  <title>shipsane · 检查测试是否被跳过、删除或弱化</title>
+  <style>svg{color:#24292f;--muted:#526376;--rule:#d8dee4}@media(prefers-color-scheme:dark){svg{color:#e0e6ed;--muted:#97a8bb;--rule:#30363d}}text{fill:currentColor;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}text{font-size:15px;font-weight:500}@media(max-width:180px){text{font-size:17px}}@media(max-width:149px){g g{display:none}text{font-size:21px;text-anchor:middle;transform:translate(14px,0.34em) translateY(-5px)}}@media(max-width:120px){text{font-size:25px}}@media(max-width:100px){text{font-size:29px}}@media(max-width:86px){text{font-size:33px}}@media(max-width:73px){text{font-size:35px}}</style>
+  <g transform="translate(57 10)">
+    <g transform="translate(3 2) scale(.8)" stroke="var(--muted)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M7 2h6M8 2v5L3 15q-1.6 3 2 3h10q3.6 0 2-3l-5-8V2M6.4 10.5h7.2"/></g>
+    <text x="28" y="15"><tspan class="full">shipsane</tspan></text>
+  </g>
+</svg>
