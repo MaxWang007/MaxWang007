@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40" viewBox="0 0 200 40" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" preserveAspectRatio="xMinYMid meet" role="img">
   <title>已合并的开源贡献</title>
-  <style>svg{color:#24292f;--muted:#526376;--rule:#d8dee4}@media(prefers-color-scheme:dark){svg{color:#e0e6ed;--muted:#97a8bb;--rule:#30363d}}text{fill:currentColor;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.short{display:none}@media(max-width:149px){.full{display:none}.short{display:inline}}text{font-size:15px;font-weight:500}@media(max-width:180px){text{font-size:17px}}@media(max-width:149px){g g{display:none}text{font-size:21px;text-anchor:middle;transform:translate(31px,0.34em) translateY(-5px)}}@media(max-width:120px){text{font-size:25px}}@media(max-width:100px){text{font-size:29px}}@media(max-width:86px){text{font-size:33px}}@media(max-width:73px){text{font-size:35px}}</style>
-  <g transform="translate(40.5 10)">
-    <g transform="translate(3 2) scale(.8)" stroke="var(--muted)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><circle cx="4" cy="4" r="2"/><circle cx="4" cy="16" r="2"/><circle cx="16" cy="16" r="2"/><path d="M4 6v8M16 14V8a4 4 0 0 0-4-4h-2m3-3-3 3 3 3"/></g>
-    <text x="28" y="15"><tspan class="full">pull requests</tspan><tspan class="short" x="29">PRs</tspan></text>
+  <style>
+    svg { color: #24292f; --icon: #526376 }
+    @media (prefers-color-scheme: dark) { svg { color: #e0e6ed; --icon: #97a8bb } }
+  </style>
+  <g transform="translate(8 12) scale(.8)" stroke="var(--icon)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <circle cx="4" cy="4" r="2"/>
+    <circle cx="4" cy="16" r="2"/>
+    <circle cx="16" cy="16" r="2"/>
+    <path d="M4 6v8M16 14V8a4 4 0 0 0-4-4h-2m3-3-3 3 3 3"/>
   </g>
+  <text x="33" y="25" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="500" font-size="15" fill="currentColor">pull requests</text>
 </svg>
